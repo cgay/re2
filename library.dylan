@@ -12,9 +12,32 @@ end library;
 // The public API.
 define module re2
   create
+    <regex>,
+    compile-regex,
+    regex-pattern,
+    regex-group-count,
+    regex-group-names,
+    regex-group-index,
+    regex-quote,
+
     <regex-error>,
     regex-error-pattern,
-    regex-error-position;
+    regex-error-position,
+
+    <regex-match>,
+    match-group,
+    match-groups,
+    match-group-start,
+    match-group-end,
+    match-group-count,
+
+    regex-search,
+    regex-full-match,
+    regex-matches?,
+    regex-find-all,
+    do-regex-matches,
+    regex-replace,
+    regex-split;
 end module;
 
 // The implementation. Exported so that tests (and the curious) can get at
@@ -51,5 +74,6 @@ define module re2-impl
     program-to-string,
     program-anchored?,
     program-first-class,
-    pike-vm-search;
+    pike-vm-search,
+    regex-program;
 end module;
