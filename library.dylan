@@ -9,8 +9,12 @@ define library re2
     re2-impl;
 end library;
 
-// The public API. (Empty for now.)
+// The public API.
 define module re2
+  create
+    <regex-error>,
+    regex-error-pattern,
+    regex-error-position;
 end module;
 
 // The implementation. Exported so that tests (and the curious) can get at
@@ -18,6 +22,7 @@ end module;
 define module re2-impl
   use common-dylan;
   use re2;
+  use simple-format;
   export
     // Character classes
     <char-class>,
@@ -28,5 +33,15 @@ define module re2-impl
     negate-char-class,
     union-char-classes,
     fold-char-class,
-    $max-code-point;
+    $max-code-point,
+
+    // Parser
+    <node>,
+    parse-regex,
+    node-to-string,
+    $flag-case-insensitive,
+    $flag-multiline,
+    $flag-dot-all,
+    $flag-ungreedy,
+    $flag-literal;
 end module;
