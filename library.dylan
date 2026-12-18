@@ -43,5 +43,12 @@ define module re2-impl
     $flag-multiline,
     $flag-dot-all,
     $flag-ungreedy,
-    $flag-literal;
+    $flag-literal,
+
+    // Compiler
+    <program>,
+    compile-program,
+    program-to-string,
+    program-anchored?,
+    program-first-class;
 end module;
