@@ -1,0 +1,11 @@
+{
+    "name": "re2",
+    "description": "Regular expressions with RE2 semantics: guaranteed linear-time matching with no backtracking.",
+    "contact": "dylan-lang@googlegroups.com",
+    "license": "MIT",
+    "version": "0.1.0",
+    "url": "https://github.com/dylan-lang/re2",
+    "keywords": ["regex", "regular expressions", "re2"],
+    "dependencies": [],
+    "dev-dependencies": ["testworks"]
+}
