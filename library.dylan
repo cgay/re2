@@ -45,10 +45,11 @@ define module re2-impl
     $flag-ungreedy,
     $flag-literal,
 
-    // Compiler
+    // Compiler and VM
     <program>,
     compile-program,
     program-to-string,
     program-anchored?,
-    program-first-class;
+    program-first-class,
+    pike-vm-search;
 end module;

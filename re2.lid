@@ -3,3 +3,4 @@ Files: library
        char-class
        syntax
        compile
+       pike-vm
